@@ -1,5 +1,25 @@
 {
+  "name": "registrostudenti",
+  "version": "0.0.0",
+  "description": "applicazione distribuita registro studenti",
+  "homepage": "https://github.com/rotagiacomo/RegistroStudenti#readme",
+  "bugs": {
+    "url": "https://github.com/rotagiacomo/RegistroStudenti/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rotagiacomo/RegistroStudenti.git"
+  },
+  "license": "ISC",
+  "author": "Giacomo Rota",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "server": "node index.js"
+  },
   "dependencies": {
     "express": "^5.3.0"
-  }
+  },
+  "devDependencies": {}
 }
